@@ -1,0 +1,15 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.box {
+    background-color: lightblue;
+    padding: 30px;
+    text-align: center;
+}
+
+.box3 {
+    grid-column: span 2;
+}

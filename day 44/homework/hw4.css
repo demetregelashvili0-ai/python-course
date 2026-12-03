@@ -1,0 +1,24 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 150px);
+    gap: 10px;
+}
+
+.box {
+    padding: 30px;
+    text-align: center;
+}
+
+.box1 { background-color: red; }
+.box2 { background-color: blue; }
+.box3 { background-color: green; }
+.box4 { background-color: yellow; }
+.box5 { background-color: orange; }
+.box6 { background-color: pink; }
+.box7 { background-color: purple; }
+.box8 { background-color: cyan; }
+.box9 { background-color: lightblue; }
+.box10 { background-color: lightgreen; }
+.box11 { background-color: gray; }
+.box12 { background-color: gold; }

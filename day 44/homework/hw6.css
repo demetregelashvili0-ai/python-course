@@ -1,0 +1,17 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 150px);
+    gap: 10px;
+
+    justify-items: end;
+    align-items: center;
+}
+
+.box {
+    width: 100px;
+    height: 80px;
+    background-color: lightblue;
+    text-align: center;
+    padding: 10px;
+}
