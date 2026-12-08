@@ -1,0 +1,13 @@
+.photo {
+    width: 90%;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #eeeeee;
+    border-radius: 12px;
+}
+
+.photo img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}

@@ -1,0 +1,19 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.block {
+    background-color: lightblue;
+    padding: 40px;
+    text-align: center;
+    flex: 1;
+    border: 2px solid blue;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,48 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+header {
+    padding: 25px;
+    margin: 5px;
+    background: lightblue;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+
+}
+aside{
+       padding: 25px;
+    margin: 5px;
+    background: lightblue;
+}
+main{
+       padding: 25px;
+    margin: 5px;
+    background: lightblue;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    margin: 5px;
+    background: lightblue;
+}
+
+footer {
+    background: lightgray;
+       padding: 25px;
+    margin: 5px;
+    background: lightblue;
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
