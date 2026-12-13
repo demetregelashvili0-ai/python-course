@@ -1,0 +1,39 @@
+
+
+.hero {
+    height: 70vh;
+    background: lightblue;
+    text-align: center;
+    padding: 2rem;
+}
+
+button {
+    padding: 1em;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 2%;
+    padding: 2rem;
+}
+
+.card {
+    background: lightgray;
+    padding: 2rem;
+}
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (min-width: 768px) {
+    .hero { font-size: 1.5rem; }
+}
+
+@media (min-width: 1024px) {
+    .hero { height: 80vh; }
+}

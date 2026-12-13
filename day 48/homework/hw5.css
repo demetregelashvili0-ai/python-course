@@ -1,0 +1,22 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    text-align: center;
+    padding: 30px;
+}
+
+
+.title {
+    font-size: clamp(24px, 5vw, 60px);
+    color: darkblue;
+}
+
+.normal {
+    font-size: 2rem;
+    color: darkred;
+}
+
+p {
+    font-size: 18px;
+}

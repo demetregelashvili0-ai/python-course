@@ -1,0 +1,49 @@
+<!-- 
+დავალება 3 — CSS Grid გალერეა
+
+წინა გაკვეთილის ბარათების გალერეა (სურათი + სათაური + ტექსტი) გადააკეთე Flexbox-ის ნაცვლად CSS Grid-ზე, grid-template-columns: repeat(auto-fit, minmax(...)) 
+გამოყენებით — ისე, რომ სვეტების რაოდენობა თავისთავად მოერგოს ეკრანის სიგანეს, media query-ების გარეშე.
+ -->
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Gallery</title>
+    <link rel="stylesheet" href="hw3.css">
+</head>
+<body>
+
+    <h1>ჩემი გალერეა</h1>
+
+    <div class="gallery">
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?1">
+            <h2>ბუნება</h2>
+            <p>ლამაზი ბუნების სურათი.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?2">
+            <h2>მთა</h2>
+            <p>მაღალი და ლამაზი მთები.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?3">
+            <h2>ზღვა</h2>
+            <p>ლურჯი და სუფთა ზღვა.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?4">
+            <h2>ქალაქი</h2>
+            <p>ლამაზი ქალაქის ხედები.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>

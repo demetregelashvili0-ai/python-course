@@ -1,0 +1,30 @@
+<!--
+დავალება 3 — Mobile-First ბარათების გალერეა
+ შექმენი 6 ბარათისგან შემდგარი გალერეა (სურათი + სათაური + ტექსტი). დაწერე CSS mobile-first პრინციპით:
+
+მობილურზე: ერთი სვეტი
+ტაბლეტზე (min-width: 768px): ორი სვეტი
+დესკტოპზე (min-width: 1024px): სამი სვეტი
+
+გამოიყენე rem/em ტექსტის ზომებისთვის და %/max-width კონტეინერისთვის — px აკრძალულია გარდა border-ისა.
+ -->
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="cw3.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card"><img src="https://picsum.photos/400/200"><h2>ბუნება</h2><p>ლამაზი ბუნება.</p></div>
+        <div class="card"><img src="https://picsum.photos/401/200"><h2>ტყე</h2><p>მწვანე ტყე.</p></div>
+        <div class="card"><img src="https://picsum.photos/402/200"><h2>მთა</h2><p>მაღალი მთები.</p></div>
+        <div class="card"><img src="https://picsum.photos/403/200"><h2>ზღვა</h2><p>ლამაზი ზღვა.</p></div>
+        <div class="card"><img src="https://picsum.photos/404/200"><h2>ტბა</h2><p>სუფთა ტბა.</p></div>
+        <div class="card"><img src="https://picsum.photos/405/200"><h2>ყვავილი</h2><p>ფერადი ყვავილები.</p></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!-- დავალება 5 — სრული ლენდინგ გვერდი (დამაჯამებელი)
+
+ააწყვე მინი ლენდინგ-გვერდი შემდეგი სექციებით:
+
+Hero — სათაური + ქვესათაური + ღილაკი, სიმაღლე vh-ით
+About/სერვისები — CSS Grid-ით ავტომატურად ეგუებადი ბარათები (auto-fit, minmax)
+Footer — მარტივი ტექსტი
+
+მოთხოვნები:
+
+html და style.css ცალ-ცალკე ფაილებში
+გამოყენებული უნდა იყოს სულ მცირე 4 განსხვავებული ერთეული (%, rem, em, vw/vh)
+მინიმუმ ორი media query (768px და 1024px)
+სურათები max-width: 100%-ით
+გვერდი ვიზუალურად "არ უნდა ტყდებოდეს" არც ერთ ეკრანის ზომაზე 320px-დან 1920px-მდე -->
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="cw5.css">
+</head>
+<body>
+
+<section class="hero">
+    <h1>მოგესალმები!</h1>
+    <p>ჩვენი სერვისები</p>
+    <button>გაიგე მეტი</button>
+</section>
+
+<section class="services">
+    <h2>სერვისები</h2>
+    <div class="cards">
+        <div class="card">დიზაინი</div>
+        <div class="card">პროგრამირება</div>
+        <div class="card">მხარდაჭერა</div>
+    </div>
+</section>
+
+<footer>© 2026 ჩემი გვერდი</footer>
+
+</body>
+</html>
