@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.text {
+    animation: show 2s ease forwards;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

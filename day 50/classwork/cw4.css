@@ -1,0 +1,17 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.2);
+}
