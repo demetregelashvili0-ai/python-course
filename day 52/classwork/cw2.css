@@ -1,0 +1,55 @@
+body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.solar-system {
+    position: relative;
+    width: 300px;
+    height: 300px;
+}
+
+.sun {
+    width: 70px;
+    height: 70px;
+    background: yellow;
+    border-radius: 50%;
+    position: absolute;
+    top: 115px;
+    left: 115px;
+    box-shadow: 0 0 30px orange;
+}
+
+.orbit {
+    width: 200px;
+    height: 200px;
+    border: 1px solid gray;
+    border-radius: 50%;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    animation: rotate 4s linear infinite;
+}
+
+.planet {
+    width: 30px;
+    height: 30px;
+    background: dodgerblue;
+    border-radius: 50%;
+    position: absolute;
+    top: -15px;
+    left: 85px;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}

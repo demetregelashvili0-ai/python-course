@@ -1,0 +1,45 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: lightblue;
+}
+
+.flower {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    animation: rotate 8s linear infinite;
+}
+
+.petal {
+    position: absolute;
+    width: 60px;
+    height: 90px;
+    background: pink;
+    border-radius: 50%;
+    left: 70px;
+    top: 10px;
+    transform-origin: 30px 90px;
+}
+
+
+.center {
+    position: absolute;
+    width: 55px;
+    height: 55px;
+    background: yellow;
+    border-radius: 50%;
+    top: 72px;
+    left: 72px;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lightblue;
+}
+
+.butterfly {
+    display: flex;
+    align-items: center;
+    animation: fly 3s ease-in-out infinite;
+}
+
+.wing {
+    width: 100px;
+    height: 130px;
+    background: linear-gradient(purple, pink);
+    border-radius: 80% 20% 70% 30%;
+}
+
+.left {
+    transform-origin: right center;
+    animation: leftWing 1s ease-in-out infinite alternate;
+}
+
+.right {
+    transform-origin: left center;
+    transform: scaleX(-1);
+    animation: rightWing 1s ease-in-out infinite alternate;
+}
+
+.body {
+    width: 18px;
+    height: 110px;
+    background: black;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+@keyframes leftWing {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(70deg);
+    }
+}
+
+@keyframes rightWing {
+    from {
+        transform: scaleX(-1) rotateY(0deg);
+    }
+    to {
+        transform: scaleX(-1) rotateY(70deg);
+    }
+}
+
+@keyframes fly {
+    0%, 100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -30px;
+    }
+}

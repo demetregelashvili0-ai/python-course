@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lightblue;
+}
+
+.clock {
+    width: 250px;
+    height: 250px;
+    border: 10px solid black;
+    border-radius: 50%;
+    background: white;
+    position: relative;
+}
+
+.number {
+    position: absolute;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.n12 {
+    top: 5px;
+    left: 110px;
+}
+
+.n3 {
+    right: 10px;
+    top: 110px;
+}
+
+.n6 {
+    bottom: 5px;
+    left: 115px;
+}
+
+.n9 {
+    left: 10px;
+    top: 110px;
+}
+
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    border-radius: 10px;
+}
+
+.hour {
+    width: 7px;
+    height: 65px;
+    background: black;
+    animation: rotate 43200s linear infinite;
+}
+
+.minute {
+    width: 5px;
+    height: 90px;
+    background: blue;
+    animation: rotate 3600s linear infinite;
+}
+
+.second {
+    width: 2px;
+    height: 105px;
+    background: red;
+    animation: rotate 60s linear infinite;
+}
+
+.center {
+    width: 15px;
+    height: 15px;
+    background: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 117px;
+    left: 117px;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
