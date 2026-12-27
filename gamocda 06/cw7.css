@@ -1,0 +1,13 @@
+.box{
+    height: 300px;
+    width: 200px;
+    background-color: #c58673;
+    color: blueviolet;
+    padding: 20px;
+    margin: 20px;
+}
+@media (min-width: 600px)
+{ .box{
+    background-color: forestgreen;
+    color: darkslategray;
+}}
