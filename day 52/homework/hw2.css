@@ -21,34 +21,6 @@ body {
     position: relative;
 }
 
-.window {
-    width: 25px;
-    height: 25px;
-    background: blue;
-    border-radius: 50%;
-    position: absolute;
-    top: 30px;
-    left: 12px;
-}
-
-.fin {
-    width: 20px;
-    height: 40px;
-    background: red;
-    position: absolute;
-    bottom: 0;
-}
-
-.left {
-    left: -15px;
-    transform: skewY(-30deg);
-}
-
-.right {
-    right: -15px;
-    transform: skewY(30deg);
-}
-
 .fire {
     width: 25px;
     height: 60px;
